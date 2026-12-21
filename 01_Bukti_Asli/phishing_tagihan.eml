@@ -1,0 +1,25 @@
+Return-Path: <billing-alert@payrol-verify-id.example>
+Received: from mail-out.attacker-relay.net (mail-out.attacker-relay.net [185.220.101.44])
+        by mx.perusahaan-target.co.id with ESMTPS id 94827104
+        for <sesilia.maryanto@perusahaan-target.co.id>; Tue, 10 Nov 2026 09:14:22 +0700 (WIB)
+Authentication-Results: mx.perusahaan-target.co.id;
+        spf=fail (sender IP is 185.220.101.44) smtp.mailfrom=payrol-verify-id.example;
+        dkim=fail reason="signature verification failed";
+        dmarc=fail (p=REJECT) header.from=perusahaan-target.co.id
+From: "HR & Payroll System" <payroll@perusahaan-target.co.id>
+To: "Sesilia Putri Maryanto" <sesilia.maryanto@perusahaan-target.co.id>
+Subject: URGENT: Verifikasi Rekap Slip Gaji & Lampiran Revisi November 2026
+Date: Tue, 10 Nov 2026 09:14:15 +0700
+Message-ID: <20261110021415.8821@payrol-verify-id.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Yth. Ibu Sesilia Putri Maryanto,
+
+Terdapat pembaruan data tunjangan November 2026. Mohon segera verifikasi akun Anda melalui portal resmi di bawah ini sebelum pukul 12.00 WIB:
+https://login-portal-keuangan.example/auth/verify
+
+Silakan periksa juga rincian kode otorisasi pada gambar lampiran: invoice_revisi.png
+
+Hormat kami,
+Divisi Keuangan & SDM
